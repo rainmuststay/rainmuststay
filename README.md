@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
+<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/banner.svg?v=4" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
 
 </div>
 
@@ -8,18 +8,59 @@
 
 ## about
 
-I build small, focused tools for the desktop I actually use - mostly in **Rust**, with a soft spot for native apps that stay out of the way.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>build</h3>
+      <p>Small, focused tools for the desktop I actually use &mdash; native Linux apps, Hyprland plugins and interfaces, mostly in Rust.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>style</h3>
+      <p>Warm dark palette, pink accents, minimal chrome. No browser tabs, no bloat.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>taste</h3>
+      <p><strong>Rounded squares over circles</strong> &mdash; I genuinely don't like circles. Give me corners with a little radius.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## featured
 
-| project | what it is |
-|---|---|
-| **[tapeur](https://github.com/rainmuststay/tapeur)** | A native X timeline for Linux. Rust, egui and libmpv. |
-| **[cursorblur](https://github.com/rainmuststay/cursorblur)** | Cursor motion blur for Hyprland 0.57, plugin bundle + GTK settings. |
-| **[ignore-the-greenz](https://github.com/rainmuststay/ignore-the-greenz)** | Client-side Fabric mod: crosshair sees through foliage. |
-| **[Plan-Card-Opencode](https://github.com/rainmuststay/Plan-Card-Opencode)** | Live task checklists and timers for OpenCode Desktop and Rune. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rainmuststay/tapeur">tapeur</a></h3>
+      <p>A native X timeline for Linux. Rust, egui and libmpv &mdash; no browser tabs, no API bill.</p>
+      <a href="https://github.com/rainmuststay/tapeur"><img src="https://img.shields.io/github/languages/top/rainmuststay/tapeur?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
+      <a href="https://github.com/rainmuststay/tapeur/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/tapeur?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rainmuststay/cursorblur">cursorblur</a></h3>
+      <p>Cursor motion blur for Hyprland 0.57: plugin bundle and a GTK settings app.</p>
+      <a href="https://github.com/rainmuststay/cursorblur"><img src="https://img.shields.io/github/languages/top/rainmuststay/cursorblur?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
+      <a href="https://github.com/rainmuststay/cursorblur/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/cursorblur?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
+      <img src="https://img.shields.io/github/license/rainmuststay/cursorblur?style=flat-square&labelColor=7caea3&color=282828" alt="license"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rainmuststay/ignore-the-greenz">ignore-the-greenz</a></h3>
+      <p>Client-side Minecraft Fabric mod: your crosshair sees straight through decorative foliage.</p>
+      <a href="https://github.com/rainmuststay/ignore-the-greenz"><img src="https://img.shields.io/github/languages/top/rainmuststay/ignore-the-greenz?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
+      <a href="https://github.com/rainmuststay/ignore-the-greenz/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/ignore-the-greenz?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
+      <img src="https://img.shields.io/github/license/rainmuststay/ignore-the-greenz?style=flat-square&labelColor=7caea3&color=282828" alt="license"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rainmuststay/Plan-Card-Opencode">Plan-Card-Opencode</a></h3>
+      <p>Live task checklists and timers for OpenCode Desktop and Rune. One plan per request.</p>
+      <a href="https://github.com/rainmuststay/Plan-Card-Opencode"><img src="https://img.shields.io/github/languages/top/rainmuststay/Plan-Card-Opencode?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
+      <a href="https://github.com/rainmuststay/Plan-Card-Opencode/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/Plan-Card-Opencode?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -59,6 +100,6 @@ I build small, focused tools for the desktop I actually use - mostly in **Rust**
 
 <div align="center">
 
-<img src="footer.svg" width="100%" alt="it is raining somewhere else"/>
+<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/footer.svg?v=4" width="100%" alt="it is raining somewhere else"/>
 
 </div>

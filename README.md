@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/banner-v2.svg" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
+<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/banner-v3.svg" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
 
 </div>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 ## about
 
@@ -25,11 +25,26 @@
   </tr>
 </table>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 ## featured
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rainmuststay/The-Rain-Repo">The-Rain-Repo</a></h3>
+      <p>A collection of random things made by RainMuSt8 &mdash; themes, tweaks and experiments.</p>
+      <a href="https://github.com/rainmuststay/The-Rain-Repo"><img src="https://img.shields.io/github/languages/top/rainmuststay/The-Rain-Repo?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
+      <a href="https://github.com/rainmuststay/The-Rain-Repo/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/The-Rain-Repo?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
+<img src="https://img.shields.io/github/languages/top/rainmuststay/The-Rain-Repo?style=flat-square&labelColor=d3869b&color=282828" alt="language"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rainmuststay/Plan-Card-Opencode">Plan-Card-Opencode</a></h3>
+      <p>Live task checklists and timers for OpenCode Desktop and Rune. One plan per request.</p>
+      <a href="https://github.com/rainmuststay/Plan-Card-Opencode"><img src="https://img.shields.io/github/languages/top/rainmuststay/Plan-Card-Opencode?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
+      <a href="https://github.com/rainmuststay/Plan-Card-Opencode/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/Plan-Card-Opencode?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/rainmuststay/tapeur">tapeur</a></h3>
@@ -42,27 +57,12 @@
       <p>Cursor motion blur for Hyprland 0.57: plugin bundle and a GTK settings app.</p>
       <a href="https://github.com/rainmuststay/cursorblur"><img src="https://img.shields.io/github/languages/top/rainmuststay/cursorblur?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
       <a href="https://github.com/rainmuststay/cursorblur/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/cursorblur?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
-      <img src="https://img.shields.io/github/license/rainmuststay/cursorblur?style=flat-square&labelColor=7caea3&color=282828" alt="license"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/rainmuststay/ignore-the-greenz">ignore-the-greenz</a></h3>
-      <p>Client-side Minecraft Fabric mod: your crosshair sees straight through decorative foliage.</p>
-      <a href="https://github.com/rainmuststay/ignore-the-greenz"><img src="https://img.shields.io/github/languages/top/rainmuststay/ignore-the-greenz?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
-      <a href="https://github.com/rainmuststay/ignore-the-greenz/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/ignore-the-greenz?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
-      <img src="https://img.shields.io/github/license/rainmuststay/ignore-the-greenz?style=flat-square&labelColor=7caea3&color=282828" alt="license"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/rainmuststay/Plan-Card-Opencode">Plan-Card-Opencode</a></h3>
-      <p>Live task checklists and timers for OpenCode Desktop and Rune. One plan per request.</p>
-      <a href="https://github.com/rainmuststay/Plan-Card-Opencode"><img src="https://img.shields.io/github/languages/top/rainmuststay/Plan-Card-Opencode?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
-      <a href="https://github.com/rainmuststay/Plan-Card-Opencode/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/Plan-Card-Opencode?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
+<img src="https://img.shields.io/github/license/rainmuststay/cursorblur?style=flat-square&labelColor=7caea3&color=282828" alt="license"/>
     </td>
   </tr>
 </table>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 ## stack
 
@@ -77,7 +77,7 @@
 
 </div>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 ## stats
 
@@ -96,7 +96,7 @@
 
 </div>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
 

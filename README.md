@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/banner.svg?v=4" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
+<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/banner-v2.svg" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
 
 </div>
 
@@ -100,6 +100,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/footer.svg?v=4" width="100%" alt="it is raining somewhere else"/>
+<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/footer.svg" width="100%" alt="it is raining somewhere else"/>
 
 </div>

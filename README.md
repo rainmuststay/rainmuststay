@@ -7,7 +7,7 @@
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-about.svg" alt="about"/>
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-about-2.svg" alt="about"/>
 </div>
 
 <table>
@@ -30,7 +30,7 @@
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-featured.svg" alt="featured"/>
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-featured-2.svg" alt="featured"/>
 </div>
 
 <table>
@@ -68,7 +68,7 @@
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-stack.svg" alt="stack"/>
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-stack-2.svg" alt="stack"/>
 </div>
 
 <div align="center">
@@ -85,7 +85,7 @@
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-stats.svg" alt="stats"/>
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-stats-2.svg" alt="stats"/>
 </div>
 
 <div align="center">

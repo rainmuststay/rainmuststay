@@ -12,7 +12,7 @@
   <tr>
     <td width="33%" valign="top" align="center">
       <h3>build</h3>
-      <p>Small, focused tools for the desktop I actually use &mdash; native Linux apps, Hyprland plugins and interfaces, mostly in Rust.</p>
+      <p>Small, focused tools for the desktop I actually use: native Linux apps, Hyprland plugins and interfaces, mostly in Rust.</p>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>style</h3>
@@ -20,7 +20,7 @@
     </td>
     <td width="33%" valign="top" align="center">
       <h3>taste</h3>
-      <p><strong>Rounded squares over circles</strong> &mdash; I genuinely don't like circles. Give me corners with a little radius.</p>
+      <p><strong>Rounded squares over circles</strong>. I genuinely don't like circles: give me corners with a little radius.</p>
     </td>
   </tr>
 </table>
@@ -33,7 +33,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/rainmuststay/The-Rain-Repo">The-Rain-Repo</a></h3>
-      <p>A collection of random things made by RainMuSt8 &mdash; themes, tweaks and experiments.</p>
+      <p>A collection of random things made by RainMuSt8: themes, tweaks and experiments.</p>
       <a href="https://github.com/rainmuststay/The-Rain-Repo"><img src="https://img.shields.io/github/languages/top/rainmuststay/The-Rain-Repo?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
       <a href="https://github.com/rainmuststay/The-Rain-Repo/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/The-Rain-Repo?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
     </td>
@@ -47,7 +47,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/rainmuststay/tapeur">tapeur</a></h3>
-      <p>A native X timeline for Linux. Rust, egui and libmpv &mdash; no browser tabs, no API bill.</p>
+      <p>A native X timeline for Linux. Rust, egui and libmpv, with no browser tabs or API bill.</p>
       <a href="https://github.com/rainmuststay/tapeur"><img src="https://img.shields.io/github/languages/top/rainmuststay/tapeur?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
       <a href="https://github.com/rainmuststay/tapeur/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/tapeur?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
     </td>

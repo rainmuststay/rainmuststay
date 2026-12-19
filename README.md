@@ -2,18 +2,6 @@
 
 <img src="banner.svg" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
 
-<img src="https://github.com/rainmuststay.png" width="104" alt="RainMuSt8"/>
-
-### *Walking on raindrops*
-
-[![Rust](https://img.shields.io/badge/Rust-282828?style=flat-square&logo=rust&logoColor=d3869b)](https://github.com/rainmuststay?tab=repositories&language=rust)
-[![Java](https://img.shields.io/badge/Java-282828?style=flat-square&logo=openjdk&logoColor=d8a656)](https://github.com/rainmuststay?tab=repositories&language=java)
-[![JavaScript](https://img.shields.io/badge/JavaScript-282828?style=flat-square&logo=javascript&logoColor=f1e9da)](https://github.com/rainmuststay?tab=repositories&language=javascript)
-[![Linux](https://img.shields.io/badge/Linux-282828?style=flat-square&logo=linux&logoColor=7caea3)](https://github.com/rainmuststay)
-[![Hyprland](https://img.shields.io/badge/Hyprland-282828?style=flat-square&logo=hyprland&logoColor=e2a6b8)](https://github.com/rainmuststay)
-
-<img src="https://readme-typing-svg.demolab.com/?lines=Walking+on+raindrops...;Native+Linux+apps+in+Rust;Hyprland+plugins+%26+interfaces;Small+things%2C+done+right&font=Inter&weight=600&center=true&vCenter=true&width=520&height=45&color=d3869b&pause=1200" alt="typing"/>
-
 </div>
 
 ---

@@ -10,15 +10,15 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <h3>build</h3>
       <p>Small, focused tools for the desktop I actually use &mdash; native Linux apps, Hyprland plugins and interfaces, mostly in Rust.</p>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <h3>style</h3>
       <p>Warm dark palette, pink accents, minimal chrome. No browser tabs, no bloat.</p>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <h3>taste</h3>
       <p><strong>Rounded squares over circles</strong> &mdash; I genuinely don't like circles. Give me corners with a little radius.</p>
     </td>

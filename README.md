@@ -41,7 +41,7 @@
       <a href="https://github.com/rainmuststay/The-Rain-Repo"><img src="https://img.shields.io/github/languages/top/rainmuststay/The-Rain-Repo?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
       <a href="https://github.com/rainmuststay/The-Rain-Repo/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/The-Rain-Repo?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/rainmuststay/Plan-Card-Opencode">Plan-Card-Opencode</a></h3>
       <p>Live task checklists and timers for OpenCode Desktop and Rune. One plan per request.</p>
       <a href="https://github.com/rainmuststay/Plan-Card-Opencode"><img src="https://img.shields.io/github/languages/top/rainmuststay/Plan-Card-Opencode?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
@@ -49,13 +49,13 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/rainmuststay/tapeur">tapeur</a></h3>
       <p>A native X timeline for Linux. Rust, egui and libmpv, with no browser tabs or API bill.</p>
       <a href="https://github.com/rainmuststay/tapeur"><img src="https://img.shields.io/github/languages/top/rainmuststay/tapeur?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
       <a href="https://github.com/rainmuststay/tapeur/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/tapeur?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/rainmuststay/cursorblur">cursorblur</a></h3>
       <p>Cursor motion blur for Hyprland 0.57: plugin bundle and a GTK settings app.</p>
       <a href="https://github.com/rainmuststay/cursorblur"><img src="https://img.shields.io/github/languages/top/rainmuststay/cursorblur?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>

@@ -36,7 +36,6 @@
       <p>A collection of random things made by RainMuSt8 &mdash; themes, tweaks and experiments.</p>
       <a href="https://github.com/rainmuststay/The-Rain-Repo"><img src="https://img.shields.io/github/languages/top/rainmuststay/The-Rain-Repo?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
       <a href="https://github.com/rainmuststay/The-Rain-Repo/stargazers"><img src="https://img.shields.io/github/stars/rainmuststay/The-Rain-Repo?style=flat-square&label=%E2%98%85&labelColor=d3869b&color=282828" alt="stars"/></a>
-<img src="https://img.shields.io/github/languages/top/rainmuststay/The-Rain-Repo?style=flat-square&labelColor=d3869b&color=282828" alt="language"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/rainmuststay/Plan-Card-Opencode">Plan-Card-Opencode</a></h3>

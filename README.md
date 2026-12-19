@@ -69,7 +69,7 @@ I build small, focused tools for the desktop I actually use — mostly in **Rust
 
 [![Streak](https://streak-stats.demolab.com/?user=rainmuststay&theme=tokyonight&hide_border=true)](https://github.com/rainmuststay)
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rainmuststay&theme=tokyo-night&hide_border=true)](https://github.com/rainmuststay)
+[![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rainmuststay&theme=tokyonight)](https://github.com/rainmuststay)
 
 </div>
 

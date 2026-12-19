@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/banner-v7.svg" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
+<img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/banner-v8.svg" width="100%" alt="RainMuSt8 - Walking on raindrops"/>
 
 </div>
 

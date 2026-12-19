@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="RainMuSt8 - Walking on raindrops">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31302f"/><stop offset="1" stop-color="#282828"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f1e9da"/><stop offset="0.55" stop-color="#e2a6b8"/><stop offset="1" stop-color="#d3869b"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#d3869b" stop-opacity="0.18"/><stop offset="1" stop-color="#d3869b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="230" rx="14" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="228" rx="13" fill="none" stroke="#3c3836" stroke-width="2"/>
+  <g>
+  <line x1="30" y1="0" x2="27" y2="14" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.18"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="1.60s" begin="0.00s" repeatCount="indefinite"/></line>
+  <line x1="80" y1="0" x2="77" y2="21" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.48"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.14s" begin="-0.37s" repeatCount="indefinite"/></line>
+  <line x1="140" y1="0" x2="137" y2="28" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.36"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.68s" begin="-0.74s" repeatCount="indefinite"/></line>
+  <line x1="205" y1="0" x2="202" y2="19" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.24"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="3.22s" begin="-1.11s" repeatCount="indefinite"/></line>
+  <line x1="270" y1="0" x2="267" y2="26" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.54"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="1.96s" begin="-1.48s" repeatCount="indefinite"/></line>
+  <line x1="330" y1="0" x2="327" y2="17" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.42"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.50s" begin="-1.85s" repeatCount="indefinite"/></line>
+  <line x1="400" y1="0" x2="397" y2="24" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.30"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="3.04s" begin="-0.22s" repeatCount="indefinite"/></line>
+  <line x1="465" y1="0" x2="462" y2="15" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.18"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="1.78s" begin="-0.59s" repeatCount="indefinite"/></line>
+  <line x1="530" y1="0" x2="527" y2="22" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.48"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.32s" begin="-0.96s" repeatCount="indefinite"/></line>
+  <line x1="600" y1="0" x2="597" y2="29" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.36"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.86s" begin="-1.33s" repeatCount="indefinite"/></line>
+  <line x1="665" y1="0" x2="662" y2="20" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.24"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="1.60s" begin="-1.70s" repeatCount="indefinite"/></line>
+  <line x1="730" y1="0" x2="727" y2="27" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.54"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.14s" begin="-0.07s" repeatCount="indefinite"/></line>
+  <line x1="795" y1="0" x2="792" y2="18" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.42"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.68s" begin="-0.44s" repeatCount="indefinite"/></line>
+  <line x1="860" y1="0" x2="857" y2="25" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.30"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="3.22s" begin="-0.81s" repeatCount="indefinite"/></line>
+  <line x1="925" y1="0" x2="922" y2="16" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.18"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="1.96s" begin="-1.18s" repeatCount="indefinite"/></line>
+  <line x1="985" y1="0" x2="982" y2="23" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.48"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.50s" begin="-1.55s" repeatCount="indefinite"/></line>
+  <line x1="1040" y1="0" x2="1037" y2="14" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.36"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="3.04s" begin="-1.92s" repeatCount="indefinite"/></line>
+  <line x1="1105" y1="0" x2="1102" y2="21" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.24"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="1.78s" begin="-0.29s" repeatCount="indefinite"/></line>
+  <line x1="1165" y1="0" x2="1162" y2="28" stroke="#7caea3" stroke-width="1.4" stroke-linecap="round" opacity="0.54"><animateTransform attributeName="transform" type="translate" from="0 -20" to="-14 260" dur="2.32s" begin="-0.66s" repeatCount="indefinite"/></line>
+  </g>
+  <g>
+  <g transform="translate(140,205)"><circle r="2" fill="none" stroke="#d3869b" stroke-width="1.2" opacity="0"><animate attributeName="r" values="2;16" dur="3.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.55;0" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+  <g transform="translate(400,205)"><circle r="2" fill="none" stroke="#d3869b" stroke-width="1.2" opacity="0"><animate attributeName="r" values="2;16" dur="3.2s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.55;0" dur="3.2s" begin="0.7s" repeatCount="indefinite"/></circle></g>
+  <g transform="translate(665,205)"><circle r="2" fill="none" stroke="#d3869b" stroke-width="1.2" opacity="0"><animate attributeName="r" values="2;16" dur="3.2s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.55;0" dur="3.2s" begin="1.4s" repeatCount="indefinite"/></circle></g>
+  <g transform="translate(925,205)"><circle r="2" fill="none" stroke="#d3869b" stroke-width="1.2" opacity="0"><animate attributeName="r" values="2;16" dur="3.2s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.55;0" dur="3.2s" begin="2.1s" repeatCount="indefinite"/></circle></g>
+  <g transform="translate(1105,205)"><circle r="2" fill="none" stroke="#d3869b" stroke-width="1.2" opacity="0"><animate attributeName="r" values="2;16" dur="3.2s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.55;0" dur="3.2s" begin="2.8s" repeatCount="indefinite"/></circle></g>
+  </g>
+  <text x="600" y="118" text-anchor="middle" font-family="Inter, Segoe UI, -apple-system, sans-serif" font-size="76" font-weight="800" letter-spacing="2" fill="url(#name)">RainMuSt8</text>
+  <text x="600" y="160" text-anchor="middle" font-family="Inter, Segoe UI, -apple-system, sans-serif" font-size="20" font-weight="500" letter-spacing="3" fill="#d4be98">WALKING ON RAINDROPS</text>
+  <line x1="470" y1="182" x2="730" y2="182" stroke="#3c3836" stroke-width="2"/>
+  <circle cx="600" cy="182" r="3.5" fill="#d3869b"/>
+</svg>

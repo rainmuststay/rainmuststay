@@ -6,7 +6,9 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
-## about
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-about.svg" alt="about"/>
+</div>
 
 <table>
   <tr>
@@ -27,11 +29,13 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
-## featured
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-featured.svg" alt="featured"/>
+</div>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/rainmuststay/The-Rain-Repo">The-Rain-Repo</a></h3>
       <p>A collection of random things made by RainMuSt8: themes, tweaks and experiments.</p>
       <a href="https://github.com/rainmuststay/The-Rain-Repo"><img src="https://img.shields.io/github/languages/top/rainmuststay/The-Rain-Repo?style=flat-square&labelColor=d3869b&color=282828" alt="language"/></a>
@@ -63,7 +67,9 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
-## stack
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-stack.svg" alt="stack"/>
+</div>
 
 <div align="center">
 
@@ -78,7 +84,9 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/divider.svg" width="100%" alt=""/></div>
 
-## stats
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rainmuststay/rainmuststay/main/title-stats.svg" alt="stats"/>
+</div>
 
 <div align="center">
 
